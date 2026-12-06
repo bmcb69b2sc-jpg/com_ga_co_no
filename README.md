@@ -1,1 +1,0 @@
-# com_ga_co_no
